@@ -1,0 +1,1 @@
+@include('team.index', ['teams' => $teams ])
